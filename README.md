@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Arafat Hossain! 👋
 
-<!--
-**ahossain-dev/ahossain-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ☁️ Aspiring Cloud & DevOps Engineer | BCA Student @ Manipal University Jaipur ('29)
 
-Here are some ideas to get you started:
+An operations veteran with a strong, proven background in enterprise workflows at **Amazon**, **Concentrix**, and **Teleperformance Global**. I am currently combining my large-scale operational experience with formal computer applications training to build, secure, and scale modern cloud-native systems infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧰 Tech Stack & Tools
+- **Programming Languages:** Python, C, Bash / Shell Scripting
+- **Core Specializations:** Cloud Architecture, Infrastructure as Code (IaC), Linux Administration, Network Infrastructure
+
+---
+
+### 📖 Words I Live By
+> "The best of people are those who bring most benefit to the rest of mankind." 
+> — Prophet Muhammad (S.A.W.)
+
+---
+
+### 🌐 Let's Connect!
+- 💼 **LinkedIn:** [linkedin.com/in/arafat-hossain](https://www.linkedin.com/in/arafat-hossain-cloud)
+- 📧 **Email:** arafat.all.socials@gmail.com
