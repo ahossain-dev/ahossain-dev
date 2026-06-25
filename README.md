@@ -21,5 +21,3 @@ An operations veteran with a strong, proven background in enterprise workflows a
 ### 🌐 Let's Connect!
 - 💼 **LinkedIn:** [linkedin.com/in/arafat-hossain](https://www.linkedin.com/in/arafat-hossain-cloud)
 - 📧 **Email:** arafat.all.socials@gmail.com
-
-Author - Arafat Hossain
